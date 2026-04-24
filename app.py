@@ -166,7 +166,7 @@ st.set_page_config(page_title="Hydraulic Calculation Agent", layout="centered")
 st.title("💧 Hydraulic Calculation Agent")
 st.caption("Pipe Flow Calculator + System Curve + Insight")
 
-pipe_tab, npsh_tab = st.tabs(["💦 Pressure Drop", "🧮 NPSH"])
+pipe_tab, npsh_tab = st.tabs(["💦 Pressure Drop", "⚙️ NPSH"])
 
 with pipe_tab:
     st.subheader("⚙️ Data Proses")
@@ -379,7 +379,7 @@ with pipe_tab:
             st.pyplot(fig)
             st.dataframe(df, use_container_width=True, hide_index=True)
 with npsh_tab:
-    st.subheader("🧮 Nett Positive Suction Head Calculator")
+    st.subheader("⚙️ Nett Positive Suction Head Calculator")
     st.caption("Hitung NPSH Available dan bandingkan dengan NPSH Required dari pump vendor.")
 
     npsh_pressure_unit = st.selectbox(
